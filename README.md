@@ -1,6 +1,6 @@
 # Rollup
 
-Rollup is a SwiftUI iPhone app for turning transaction messages into simple spending totals for today, this week, and this month.
+Rollup is a SwiftUI iOS app for turning transaction messages into simple spending totals for today, this week, and this month.
 
 It is currently built around Ghanaian transaction alerts and local-first storage:
 
