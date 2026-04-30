@@ -32,7 +32,7 @@ struct CalendarSheet: View {
                             .foregroundStyle(.secondary)
 
                         Text(spentText)
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(.system(size: 28, weight: .semibold, design: .rounded))
                             .foregroundStyle(.primary)
                     }
 
@@ -44,7 +44,7 @@ struct CalendarSheet: View {
                             .foregroundStyle(.secondary)
 
                         Text(receivedText)
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(.system(size: 28, weight: .semibold, design: .rounded))
                             .foregroundStyle(.primary)
                     }
                 }

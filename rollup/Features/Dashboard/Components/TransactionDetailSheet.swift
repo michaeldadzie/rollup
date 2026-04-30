@@ -50,7 +50,7 @@ struct TransactionDetailSheet: View {
     private var amountHeader: some View {
         VStack(spacing: 10) {
             Text(signedAmountText)
-                .font(.system(size: 52, weight: .semibold))
+                .font(.system(size: 52, weight: .semibold, design: .rounded))
                 .monospacedDigit()
                 .foregroundStyle(transaction.direction == .credit ? .green : .primary)
                 .frame(maxWidth: .infinity, alignment: .center)

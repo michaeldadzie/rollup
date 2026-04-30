@@ -18,7 +18,7 @@ struct BigTotalRow: View {
                 .opacity(style == .primary ? 1 : 0.45)
 
             Text(suffix)
-                .font(.system(size: 22, weight: .semibold))
+                .font(.system(size: 22, weight: .semibold, design: .rounded))
                 .foregroundStyle(style == .primary ? .primary : .secondary)
                 .opacity(style == .primary ? 0.9 : 0.35)
 
@@ -30,9 +30,9 @@ struct BigTotalRow: View {
     private var fontForStyle: Font {
         switch style {
         case .primary:
-            return .system(size: 50, weight: .semibold)
+            return .system(size: 50, weight: .semibold, design: .rounded)
         case .secondary:
-            return .system(size: 38, weight: .semibold)
+            return .system(size: 38, weight: .semibold, design: .rounded)
         }
     }
 }
@@ -60,7 +60,7 @@ struct TransactionPillRow: View {
 
             VStack(alignment: .trailing, spacing: 4) {
                 Text(signedAmountText)
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.system(size: 17, weight: .semibold, design: .rounded))
                     .foregroundStyle(amountForeground)
                     .monospacedDigit()
 
